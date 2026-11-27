@@ -39,11 +39,11 @@ public class Alturas {
 
     }
     public static int calcularAlumnosAlturaSuperior(double media){
-        return media;
+        return 1;
 
     }
     public static int calcularAlumnosAlturaInferior(double media){
-        return media;
+        return 1;
     }
 
 
